@@ -1,0 +1,8 @@
+## Interface: 20504
+## Title: OneBag
+## Notes: Unifica todas las bolsas en una sola ventana
+## Author: Tu Nombre
+## Version: 1.0
+## SavedVariables: OneBagDB
+
+OneBag.lua
